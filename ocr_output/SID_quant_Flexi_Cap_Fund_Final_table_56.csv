@@ -1,0 +1,7 @@
+Particulars,Amount (in Rs.),No of units,NAV per unit (in Rs.)
+"Invested on March 31, 2017 (A)","10,000","1,000",10.00
+"Value of above investment as on March 31, 2018 (gross of all expenses) (B)","11,500","1,000",11.50
+Total Expenses charged during the year @2% p.a. (assumed) (C),200,,0.20
+"Value of above investment as on March 31, 2018 (net of all expenses) (D) = (B-C)","11,300","1,000",11.30
+Returns (%) (gross of all applicable expenses) (E) = ((B/A)-1),15.0%,15.0%,15.0%
+Returns (%) (net of all applicable expenses) (F) = ((D/A)-1),13.0%,13.0%,13.0%

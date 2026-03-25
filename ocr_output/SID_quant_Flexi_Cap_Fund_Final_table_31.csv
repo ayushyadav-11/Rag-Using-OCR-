@@ -1,0 +1,4 @@
+Scenario,Broker Code mentioned by the investor,Plan mentioned by the investor,Default Plan to be captured
+1,Not mentioned,Direct,Direct Plan
+2,Not mentioned,Regular,Direct Plan
+3,Mentioned,Direct,Direct Plan

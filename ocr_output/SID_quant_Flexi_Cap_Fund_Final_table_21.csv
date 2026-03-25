@@ -1,0 +1,4 @@
+Position,Exposure
+Long Future,Futures Price * Lot Size * Number of Contracts
+Short Future,Futures Price * Lot Size * Number of Contracts
+Option bought,Option Premium Paid * Lot Size * Number of Contracts.

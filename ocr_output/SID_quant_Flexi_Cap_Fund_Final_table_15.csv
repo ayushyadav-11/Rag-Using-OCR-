@@ -1,0 +1,9 @@
+Particulars,Index Future,Actual Purchase of Stocks
+Index at the beginning of the month,5500,5500
+Price of 1 month future,5830,
+A. Execution cost: Carry and other index future costs,10,
+B. Brokerage cost: Assumed at,7.02,8.75
+0.2% of Index Future,,
+0.25% for spot Stocks,,
+C. Gains on surplus fund: (Assumed 8% p.a. return on 85% of the money left after paying 15% margin) (8%*5500*85%*30 days/365),30.74,0
+Total Cost (A+B-C),-13.72,8.75

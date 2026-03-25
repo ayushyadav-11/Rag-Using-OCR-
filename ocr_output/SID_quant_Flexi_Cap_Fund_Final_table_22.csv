@@ -1,0 +1,6 @@
+0,1,2,3,4
+Bond Tenor (yrs),1,3,5,10
+Price Volatility (%) (annualized),0.6,1.2,1.7,3.4
+Repo Tenor,Number of standard deviations needed to lose 10%,Number of standard deviations needed to lose 10%,Number of standard deviations needed to lose 10%,Number of standard deviations needed to lose 10%
+1 day,258,136,94,48
+7 days,98,52,36,18

@@ -1,0 +1,5 @@
+,Stock / Index Options,Buy Call,Sell Call,Buy Put,Sell Put
+1,View on underlying,Positive,Negative,Negative,Positive
+2,Premium,Pay,Receive,Pay,Receive
+3,Risk Potential,Limited premium paid,Unlimited,Limited to premium paid,Unlimited
+4,Return Potential,Unlimited,Premium Received,Unlimited,Premium Received
